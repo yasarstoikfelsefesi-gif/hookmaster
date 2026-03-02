@@ -2,12 +2,13 @@
   "name": "quickslide",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://hookmaster.vercel.app",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "deploy": "npm run build && npm run start"
+    "deploy": "npm run build"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
